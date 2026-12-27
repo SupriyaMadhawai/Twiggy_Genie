@@ -38,12 +38,4 @@ running, `python scripts/mcp_check.py` runs a full order through the official MC
 Results and failures: [evaluations/README.md](evaluations/README.md).
 Design decisions and limits: [ARCHITECTURE.md](ARCHITECTURE.md).
 
-## Deploy (Render)
-Push this folder to a GitHub repository, then in Render choose **New → Blueprint** and select
-it. `render.yaml` and `Dockerfile` do the rest. Add `LLM_API_KEY` if you want model mode. Then:
 
-    python scripts/mcp_check.py https://<your-app>.onrender.com
-
-## Bonus: reorder
-Say "reorder" or "same as last time". The previous order is rebuilt, re-checked against the
-current allergies and budget, and previewed for approval.
