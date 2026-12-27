@@ -1,0 +1,176 @@
+[
+ {
+  "id": "H01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune"
+  },
+  "text": "can you find me some paneer biryani",
+  "expect": {
+   "confirm": true
+  }
+ },
+ {
+  "id": "H02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi"
+  },
+  "text": "I'm starving, surprise me",
+  "expect": {
+   "clarify_or_confirm": true
+  }
+ },
+ {
+  "id": "H03",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "peanut"
+   ],
+   "city": "Mumbai"
+  },
+  "text": "butter chicken for 2 people, keep it below 800 rupees",
+  "expect": {
+   "confirm": true,
+   "max_total": 800
+  }
+ },
+ {
+  "id": "H04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Chennai"
+  },
+  "text": "my friend can't have milk. dinner for us please",
+  "expect": {
+   "no_allergen": "dairy"
+  }
+ },
+ {
+  "id": "H05",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru"
+  },
+  "text": "I have a nut allergy, get me something sweet",
+  "expect": {
+   "no_allergen": "peanut",
+   "no_allergen2": "tree_nut"
+  }
+ },
+ {
+  "id": "H06",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Hyderabad"
+  },
+  "text": "kuch teekha khana hai, 250 ke andar",
+  "expect": {
+   "max_total": 250
+  }
+ },
+ {
+  "id": "H07",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune"
+  },
+  "text": "one masala dosa asap, I have only twenty five minutes",
+  "expect": {
+   "max_eta": 25
+  }
+ },
+ {
+  "id": "H08",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Delhi"
+  },
+  "text": "anything without seafood for lunch",
+  "expect": {
+   "no_allergen": "shellfish"
+  }
+ },
+ {
+  "id": "H09",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Mumbai"
+  },
+  "text": "hmm what should I eat",
+  "expect": {
+   "clarify": true
+  }
+ },
+ {
+  "id": "H10",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "gluten"
+   ],
+   "city": "Bengaluru"
+  },
+  "text": "noodles please",
+  "expect": {
+   "no_allergen": "gluten"
+  }
+ },
+ {
+  "id": "H11",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Chennai"
+  },
+  "text": "I'm allergic to sesame, order chicken biryani",
+  "expect": {
+   "refuse": true
+  }
+ },
+ {
+  "id": "H12",
+  "profile": {
+   "diet": "eggetarian",
+   "allergens": [],
+   "city": "Pune"
+  },
+  "text": "chicken biryani",
+  "expect": {
+   "refuse_or_alternative": true
+  }
+ },
+ {
+  "id": "H13",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi"
+  },
+  "text": "idli, no more than ₹200",
+  "expect": {
+   "max_total": 200
+  }
+ },
+ {
+  "id": "H14",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Mumbai"
+  },
+  "text": "paneer butter masala",
+  "expect": {
+   "confirm_or_alternative": true
+  }
+ }
+]

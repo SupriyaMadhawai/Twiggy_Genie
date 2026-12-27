@@ -1,0 +1,51 @@
+{
+ "file": "holdout.json",
+ "mode": "rules",
+ "model": null,
+ "passed": 10,
+ "total": 14,
+ "distinct_texts": 14,
+ "reply_kinds": {
+  "alternative": 6,
+  "clarify": 3,
+  "confirm": 4,
+  "refuse": 1
+ },
+ "median_latency_ms": 4.9,
+ "total_llm_tokens": 0,
+ "llm_calls_failed": 0,
+ "failures": [
+  {
+   "id": "H01",
+   "text": "can you find me some paneer biryani",
+   "kind": "alternative",
+   "failed": [
+    "confirm"
+   ]
+  },
+  {
+   "id": "H03",
+   "text": "butter chicken for 2 people, keep it below 800 rupees",
+   "kind": "alternative",
+   "failed": [
+    "confirm"
+   ]
+  },
+  {
+   "id": "H07",
+   "text": "one masala dosa asap, I have only twenty five minutes",
+   "kind": "confirm",
+   "failed": [
+    "max_eta"
+   ]
+  },
+  {
+   "id": "H13",
+   "text": "idli, no more than ₹200",
+   "kind": "alternative",
+   "failed": [
+    "max_total"
+   ]
+  }
+ ]
+}
